@@ -6,6 +6,12 @@ AgentForge AI is an enterprise-grade architecture advisory platform designed to 
 
 The platform simulates multiple specialized AI consultants that collaboratively generate architectural blueprints for modern enterprise AI deployments across industries such as finance, healthcare, retail, manufacturing, and enterprise SaaS.
 
+## 🌐 Live Demo
+
+Amazon PartyRock Application:
+[AgentForge AI Enterprise Consulting Demo](https://partyrock.aws/u/Venkat-017/XgVfs9y08/AgentForge-AI-Enterprise-Consulting?utm_source=chatgpt.com)
+
+
 ---
 
 # 🚀 Platform Objective
